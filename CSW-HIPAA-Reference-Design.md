@@ -481,10 +481,10 @@ Retain forensic exports for minimum **6 years** per HIPAA documentation requirem
 ## Related Frameworks
 
 - [CSW Epic EHR Microsegmentation Guide](https://github.com/chandrapati/CSW-Epic-Microsegmentation-Guide) — step-by-step Epic tier scopes, ADM, Interconnect/HL7, enforcement, and quarterly HIPAA evidence pack (implements many controls below for Epic estates).
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — HHS recognises 800-53 as a basis for satisfying §164.306(a) administrative, physical, and technical safeguards.
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md) — for healthcare entities operating under both HIPAA and ISO 27001.
-- [NIS2 (EU 2022/2555)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIS2/CSW-NIS2-Technical-Runbook.md) — for healthcare entities with EU operations; healthcare is an essential sector under NIS2.
-- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) — the ZTA pattern that underpins many of the technical safeguards above.
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — HHS recognises 800-53 as a basis for satisfying §164.306(a) administrative, physical, and technical safeguards.
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md) — for healthcare entities operating under both HIPAA and ISO 27001.
+- [NIS2 (EU 2022/2555)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIS2/CSW-NIS2-Reference-Design.md) — for healthcare entities with EU operations; healthcare is an essential sector under NIS2.
+- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) — the ZTA pattern that underpins many of the technical safeguards above.
 
 ---
 
@@ -501,4 +501,4 @@ Retain forensic exports for minimum **6 years** per HIPAA documentation requirem
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
